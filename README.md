@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: Comedic timing and witty remarks are my bread and butter!
 -->
 
-- 🔭 I’m currently working on the Learn to Cloud platform to upskill on various aspects within IT and Software Engineering.
+- 🔭 I’m currently working on the CoderCo DevOps Bootcamp platform to upskill on various aspects within IT and Software Engineering.
 - 🌱 I’m currently learning Linux, Networking, Programming, and Cloud Engineering.
 - 👯 I’m looking to collaborate on open-source projects with different developers.
 - 🤔 I’m looking for help with finding the best DevOps and Cloud projects for beginners and building a strong portfolio of my work.
